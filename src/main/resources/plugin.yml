@@ -1,0 +1,14 @@
+name: GodMace
+version: '${project.version}'
+main: dev.godmace.GodMace
+api-version: '1.21'
+description: Upgradeable GODMACE that levels up by killing players
+commands:
+  godmace:
+    description: Give a GODMACE
+    usage: /godmace [player]
+    permission: godmace.give
+permissions:
+  godmace.give:
+    description: Allows giving a GODMACE
+    default: op
